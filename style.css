@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #ff6b6b, #feca57); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.counter { background: #fff; padding: 40px; border-radius: 20px; width: 300px; text-align: center; }
+.counter h1 { color: #333; margin-bottom: 20px; }
+#count { font-size: 72px; font-weight: bold; color: #333; margin-bottom: 20px; }
+.buttons { display: flex; gap: 10px; }
+.buttons button { flex: 1; padding: 20px; font-size: 24px; border: none; border-radius: 10px; cursor: pointer; background: #333; color: #fff; }
